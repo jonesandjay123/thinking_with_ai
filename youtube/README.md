@@ -8,3 +8,4 @@
 - [零度解說](lingdu-explainer/)
 - [Meditation Math](meditation-math/)
 - [老金：奇科・澤維爾《Pinga-Fogo》生命哲學與 Q&A（2026-10）](laojin/chico-xavier-pinga-fogo-1971/)
+- [Project Camelot：William Tompkins 訪談與主張查核（2016-12-15，兩部）](project-camelot/william-tompkins-selected-by-extraterrestrials-2016-12-15/)
