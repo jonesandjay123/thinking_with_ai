@@ -28,6 +28,8 @@
 - [AI Selection、JEV 與「有球來就打」](./conversations/ai-selection-jev-play-the-ball-2026-09-21/)
 - [AI、不可取代性與「不要錯過自己真正想活的人生」](./conversations/ai-irreplaceability-lived-experience-2026-09-25/)
 
+- [看透世界之後，如何繼續熱愛世界？（2026-12-22，旅行思想筆記摘要）](./conversations/disenchantment-and-lived-experience-2026-12-22/)
+
 ### 4. 關鍵決策
 - [Repo 2.0 Upgrade Decision Log](./decision-log/2026-04-repo-2.0-upgrade.md)
 
